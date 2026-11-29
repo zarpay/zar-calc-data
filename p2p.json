@@ -1,10 +1,10 @@
 {
-  "ts": 1795932117044,
+  "ts": 1795935679911,
   "results": {
     "BD": {
       "fiat": "BDT",
       "marketRate": 125.336727,
-      "p2pMedian": 134.01,
+      "p2pMedian": 134.02,
       "offsetPct": 6.9,
       "source": "binance",
       "nAds": 10
@@ -12,7 +12,7 @@
     "PK": {
       "fiat": "PKR",
       "marketRate": 276.533737,
-      "p2pMedian": 293.7,
+      "p2pMedian": 293.61,
       "offsetPct": 6.2,
       "source": "binance",
       "nAds": 10
@@ -20,8 +20,8 @@
     "LK": {
       "fiat": "LKR",
       "marketRate": 332.50319,
-      "p2pMedian": 352.07,
-      "offsetPct": 5.9,
+      "p2pMedian": 352.45,
+      "offsetPct": 6,
       "source": "binance",
       "nAds": 10
     },
@@ -52,7 +52,7 @@
     "AO": {
       "fiat": "AOA",
       "marketRate": 923.844965,
-      "p2pMedian": 1231.26,
+      "p2pMedian": 1231.25,
       "offsetPct": 33.3,
       "source": "binance",
       "nAds": 10
@@ -92,23 +92,23 @@
     "DO": {
       "fiat": "DOP",
       "marketRate": 60.037883,
-      "p2pMedian": 62.13,
-      "offsetPct": 3.5,
+      "p2pMedian": 62,
+      "offsetPct": 3.3,
       "source": "binance",
       "nAds": 10
     },
     "HN": {
       "fiat": "HNL",
       "marketRate": 26.861586,
-      "p2pMedian": 27.62,
-      "offsetPct": 2.8,
+      "p2pMedian": 27.5,
+      "offsetPct": 2.4,
       "source": "binance",
       "nAds": 10
     },
     "CR": {
       "fiat": "CRC",
       "marketRate": 443.367853,
-      "p2pMedian": 437.09,
+      "p2pMedian": 437.1,
       "offsetPct": -1.4,
       "source": "binance",
       "nAds": 10
@@ -116,16 +116,16 @@
     "PY": {
       "fiat": "PYG",
       "marketRate": 6417.093105,
-      "p2pMedian": 6378,
-      "offsetPct": -0.6,
+      "p2pMedian": 6372,
+      "offsetPct": -0.7,
       "source": "binance",
       "nAds": 10
     },
     "ZM": {
       "fiat": "ZMW",
       "marketRate": 20.87317,
-      "p2pMedian": 21.85,
-      "offsetPct": 4.7,
+      "p2pMedian": 21.8,
+      "offsetPct": 4.4,
       "source": "binance",
       "nAds": 10
     }
