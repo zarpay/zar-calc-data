@@ -1,18 +1,18 @@
 {
-  "ts": 1796627025180,
+  "ts": 1796630507555,
   "results": {
     "BD": {
       "fiat": "BDT",
       "marketRate": 124.950011,
-      "p2pMedian": 132.8,
-      "offsetPct": 6.3,
+      "p2pMedian": 132.75,
+      "offsetPct": 6.2,
       "source": "binance",
       "nAds": 10
     },
     "PK": {
       "fiat": "PKR",
       "marketRate": 276.412969,
-      "p2pMedian": 298,
+      "p2pMedian": 298.1,
       "offsetPct": 7.8,
       "source": "binance",
       "nAds": 10
@@ -20,8 +20,8 @@
     "LK": {
       "fiat": "LKR",
       "marketRate": 332.590557,
-      "p2pMedian": 352.06,
-      "offsetPct": 5.9,
+      "p2pMedian": 361.28,
+      "offsetPct": 8.6,
       "source": "binance",
       "nAds": 10
     },
@@ -52,7 +52,7 @@
     "AO": {
       "fiat": "AOA",
       "marketRate": 922.535302,
-      "p2pMedian": 1245,
+      "p2pMedian": 1245.02,
       "offsetPct": 35,
       "source": "binance",
       "nAds": 10
@@ -60,7 +60,7 @@
     "KE": {
       "fiat": "KES",
       "marketRate": 130.202811,
-      "p2pMedian": 131,
+      "p2pMedian": 130.95,
       "offsetPct": 0.6,
       "source": "binance",
       "nAds": 10
@@ -76,7 +76,7 @@
     "UG": {
       "fiat": "UGX",
       "marketRate": 4261.226309,
-      "p2pMedian": 4346,
+      "p2pMedian": 4345.05,
       "offsetPct": 2,
       "source": "binance",
       "nAds": 10
@@ -108,24 +108,24 @@
     "CR": {
       "fiat": "CRC",
       "marketRate": 443.52001,
-      "p2pMedian": 441.18,
-      "offsetPct": -0.5,
+      "p2pMedian": 441,
+      "offsetPct": -0.6,
       "source": "binance",
       "nAds": 10
     },
     "PY": {
       "fiat": "PYG",
       "marketRate": 6359.694423,
-      "p2pMedian": 6210,
-      "offsetPct": -2.4,
+      "p2pMedian": 6212,
+      "offsetPct": -2.3,
       "source": "binance",
       "nAds": 10
     },
     "ZM": {
       "fiat": "ZMW",
       "marketRate": 21.152052,
-      "p2pMedian": 21.99,
-      "offsetPct": 4,
+      "p2pMedian": 22.04,
+      "offsetPct": 4.2,
       "source": "binance",
       "nAds": 10
     }
