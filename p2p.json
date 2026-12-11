@@ -1,33 +1,33 @@
 {
-  "ts": 1796947455953,
+  "ts": 1796951223023,
   "results": {
     "BD": {
       "fiat": "BDT",
-      "marketRate": 124.500653,
+      "marketRate": 124.904801,
       "p2pMedian": 133.16,
-      "offsetPct": 7,
+      "offsetPct": 6.6,
       "source": "binance",
       "nAds": 10
     },
     "PK": {
       "fiat": "PKR",
-      "marketRate": 276.248709,
+      "marketRate": 277.516714,
       "p2pMedian": 297.69,
-      "offsetPct": 7.8,
+      "offsetPct": 7.3,
       "source": "binance",
       "nAds": 10
     },
     "LK": {
       "fiat": "LKR",
-      "marketRate": 332.857239,
-      "p2pMedian": 352.3,
-      "offsetPct": 5.8,
+      "marketRate": 332.858731,
+      "p2pMedian": 352.88,
+      "offsetPct": 6,
       "source": "binance",
       "nAds": 10
     },
     "ET": {
       "fiat": "ETB",
-      "marketRate": 161.681591,
+      "marketRate": 162.713578,
       "p2pMedian": null,
       "offsetPct": null,
       "source": null,
@@ -35,31 +35,31 @@
     },
     "GH": {
       "fiat": "GHS",
-      "marketRate": 11.977026,
+      "marketRate": 12.02327,
       "p2pMedian": 12.45,
-      "offsetPct": 3.9,
+      "offsetPct": 3.5,
       "source": "bybit",
       "nAds": 10
     },
     "CD": {
       "fiat": "CDF",
-      "marketRate": 2302.8595,
+      "marketRate": 2318.525751,
       "p2pMedian": 2550.88,
-      "offsetPct": 10.8,
+      "offsetPct": 10,
       "source": "binance",
       "nAds": 10
     },
     "AO": {
       "fiat": "AOA",
-      "marketRate": 923.847024,
-      "p2pMedian": 1235.08,
-      "offsetPct": 33.7,
+      "marketRate": 928.752406,
+      "p2pMedian": 1235.01,
+      "offsetPct": 33,
       "source": "binance",
       "nAds": 10
     },
     "KE": {
       "fiat": "KES",
-      "marketRate": 130.073261,
+      "marketRate": 130.168335,
       "p2pMedian": 130.5,
       "offsetPct": 0.3,
       "source": "binance",
@@ -67,65 +67,65 @@
     },
     "CO": {
       "fiat": "COP",
-      "marketRate": 3497.854643,
-      "p2pMedian": 3495,
-      "offsetPct": -0.1,
+      "marketRate": 3511.155037,
+      "p2pMedian": 3500,
+      "offsetPct": -0.3,
       "source": "binance",
       "nAds": 10
     },
     "UG": {
       "fiat": "UGX",
-      "marketRate": 4175.757245,
-      "p2pMedian": 4285,
-      "offsetPct": 2.6,
+      "marketRate": 4238.700248,
+      "p2pMedian": 4284.98,
+      "offsetPct": 1.1,
       "source": "binance",
       "nAds": 10
     },
     "GT": {
       "fiat": "GTQ",
-      "marketRate": 7.647235,
-      "p2pMedian": 7.7,
-      "offsetPct": 0.7,
+      "marketRate": 7.696063,
+      "p2pMedian": 7.659,
+      "offsetPct": -0.5,
       "source": "binance",
       "nAds": 10
     },
     "DO": {
       "fiat": "DOP",
-      "marketRate": 61.530281,
+      "marketRate": 62.024723,
       "p2pMedian": 63.03,
-      "offsetPct": 2.4,
+      "offsetPct": 1.6,
       "source": "binance",
       "nAds": 10
     },
     "HN": {
       "fiat": "HNL",
-      "marketRate": 26.847222,
+      "marketRate": 27.042051,
       "p2pMedian": 28.18,
-      "offsetPct": 5,
+      "offsetPct": 4.2,
       "source": "binance",
       "nAds": 10
     },
     "CR": {
       "fiat": "CRC",
-      "marketRate": 442.532487,
-      "p2pMedian": 442.3,
-      "offsetPct": -0.1,
+      "marketRate": 445.491059,
+      "p2pMedian": 441.9,
+      "offsetPct": -0.8,
       "source": "binance",
       "nAds": 10
     },
     "PY": {
       "fiat": "PYG",
-      "marketRate": 6304.678986,
-      "p2pMedian": 6108,
-      "offsetPct": -3.1,
+      "marketRate": 6334.292639,
+      "p2pMedian": 6109.79,
+      "offsetPct": -3.5,
       "source": "binance",
       "nAds": 10
     },
     "ZM": {
       "fiat": "ZMW",
-      "marketRate": 21.393855,
+      "marketRate": 21.529499,
       "p2pMedian": 22.4,
-      "offsetPct": 4.7,
+      "offsetPct": 4,
       "source": "binance",
       "nAds": 10
     }
