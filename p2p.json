@@ -1,10 +1,10 @@
 {
-  "ts": 1796969001216,
+  "ts": 1796972581141,
   "results": {
     "BD": {
       "fiat": "BDT",
       "marketRate": 124.904801,
-      "p2pMedian": 133.9,
+      "p2pMedian": 133.94,
       "offsetPct": 7.2,
       "source": "binance",
       "nAds": 10
@@ -12,16 +12,16 @@
     "PK": {
       "fiat": "PKR",
       "marketRate": 277.516714,
-      "p2pMedian": 298.85,
-      "offsetPct": 7.7,
+      "p2pMedian": 297.98,
+      "offsetPct": 7.4,
       "source": "binance",
       "nAds": 10
     },
     "LK": {
       "fiat": "LKR",
       "marketRate": 332.858731,
-      "p2pMedian": 353.15,
-      "offsetPct": 6.1,
+      "p2pMedian": 353.65,
+      "offsetPct": 6.2,
       "source": "binance",
       "nAds": 10
     },
@@ -36,8 +36,8 @@
     "GH": {
       "fiat": "GHS",
       "marketRate": 12.02327,
-      "p2pMedian": 12.43,
-      "offsetPct": 3.4,
+      "p2pMedian": 12.46,
+      "offsetPct": 3.6,
       "source": "bybit",
       "nAds": 10
     },
@@ -52,31 +52,31 @@
     "AO": {
       "fiat": "AOA",
       "marketRate": 928.752406,
-      "p2pMedian": 1238.01,
-      "offsetPct": 33.3,
+      "p2pMedian": 1235.04,
+      "offsetPct": 33,
       "source": "binance",
       "nAds": 10
     },
     "KE": {
       "fiat": "KES",
       "marketRate": 130.168335,
-      "p2pMedian": 130.5,
-      "offsetPct": 0.3,
+      "p2pMedian": 130.65,
+      "offsetPct": 0.4,
       "source": "binance",
       "nAds": 10
     },
     "CO": {
       "fiat": "COP",
       "marketRate": 3511.155037,
-      "p2pMedian": 3503.04,
-      "offsetPct": -0.2,
+      "p2pMedian": 3488,
+      "offsetPct": -0.7,
       "source": "binance",
       "nAds": 10
     },
     "UG": {
       "fiat": "UGX",
       "marketRate": 4238.700248,
-      "p2pMedian": 4285,
+      "p2pMedian": 4286.01,
       "offsetPct": 1.1,
       "source": "binance",
       "nAds": 10
@@ -124,8 +124,8 @@
     "ZM": {
       "fiat": "ZMW",
       "marketRate": 21.529499,
-      "p2pMedian": 22.45,
-      "offsetPct": 4.3,
+      "p2pMedian": 22.49,
+      "offsetPct": 4.5,
       "source": "binance",
       "nAds": 10
     }
