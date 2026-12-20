@@ -1,11 +1,11 @@
 {
-  "ts": 1797757275977,
+  "ts": 1797760874221,
   "results": {
     "BD": {
       "fiat": "BDT",
       "marketRate": 124.608812,
-      "p2pMedian": 133.5,
-      "offsetPct": 7.1,
+      "p2pMedian": 133.15,
+      "offsetPct": 6.9,
       "source": "binance",
       "nAds": 10
     },
@@ -36,8 +36,8 @@
     "GH": {
       "fiat": "GHS",
       "marketRate": 12.041229,
-      "p2pMedian": 12.46,
-      "offsetPct": 3.5,
+      "p2pMedian": 12.47,
+      "offsetPct": 3.6,
       "source": "bybit",
       "nAds": 10
     },
@@ -52,8 +52,8 @@
     "AO": {
       "fiat": "AOA",
       "marketRate": 926.401548,
-      "p2pMedian": 1240.12,
-      "offsetPct": 33.9,
+      "p2pMedian": 1239.2,
+      "offsetPct": 33.8,
       "source": "binance",
       "nAds": 10
     },
@@ -76,8 +76,8 @@
     "UG": {
       "fiat": "UGX",
       "marketRate": 4104.398767,
-      "p2pMedian": 4330,
-      "offsetPct": 5.5,
+      "p2pMedian": 4342,
+      "offsetPct": 5.8,
       "source": "binance",
       "nAds": 10
     },
@@ -116,7 +116,7 @@
     "PY": {
       "fiat": "PYG",
       "marketRate": 6237.140213,
-      "p2pMedian": 6259,
+      "p2pMedian": 6260,
       "offsetPct": 0.4,
       "source": "binance",
       "nAds": 10
@@ -124,8 +124,8 @@
     "ZM": {
       "fiat": "ZMW",
       "marketRate": 21.986229,
-      "p2pMedian": 22.9,
-      "offsetPct": 4.2,
+      "p2pMedian": 22.88,
+      "offsetPct": 4.1,
       "source": "binance",
       "nAds": 10
     }
