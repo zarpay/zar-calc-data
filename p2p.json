@@ -1,10 +1,10 @@
 {
-  "ts": 1797915696137,
+  "ts": 1797919367629,
   "results": {
     "BD": {
       "fiat": "BDT",
       "marketRate": 124.987163,
-      "p2pMedian": 133.3,
+      "p2pMedian": 133.41,
       "offsetPct": 6.7,
       "source": "binance",
       "nAds": 10
@@ -12,8 +12,8 @@
     "PK": {
       "fiat": "PKR",
       "marketRate": 276.550311,
-      "p2pMedian": 297,
-      "offsetPct": 7.4,
+      "p2pMedian": 297.69,
+      "offsetPct": 7.6,
       "source": "binance",
       "nAds": 10
     },
@@ -52,8 +52,8 @@
     "AO": {
       "fiat": "AOA",
       "marketRate": 933.2052,
-      "p2pMedian": 1240.95,
-      "offsetPct": 33,
+      "p2pMedian": 1246.01,
+      "offsetPct": 33.5,
       "source": "binance",
       "nAds": 10
     },
@@ -68,23 +68,23 @@
     "CO": {
       "fiat": "COP",
       "marketRate": 3421.164343,
-      "p2pMedian": 3418.5,
-      "offsetPct": -0.1,
+      "p2pMedian": 3410,
+      "offsetPct": -0.3,
       "source": "binance",
       "nAds": 10
     },
     "UG": {
       "fiat": "UGX",
       "marketRate": 4106.152269,
-      "p2pMedian": 4334.2,
-      "offsetPct": 5.6,
+      "p2pMedian": 4343,
+      "offsetPct": 5.8,
       "source": "binance",
       "nAds": 10
     },
     "GT": {
       "fiat": "GTQ",
       "marketRate": 7.649422,
-      "p2pMedian": 7.705,
+      "p2pMedian": 7.701,
       "offsetPct": 0.7,
       "source": "binance",
       "nAds": 10
@@ -100,24 +100,24 @@
     "HN": {
       "fiat": "HNL",
       "marketRate": 26.85215,
-      "p2pMedian": 28.33,
-      "offsetPct": 5.5,
+      "p2pMedian": 28.14,
+      "offsetPct": 4.8,
       "source": "binance",
       "nAds": 10
     },
     "CR": {
       "fiat": "CRC",
       "marketRate": 441.971264,
-      "p2pMedian": 443.1,
-      "offsetPct": 0.3,
+      "p2pMedian": 443,
+      "offsetPct": 0.2,
       "source": "binance",
       "nAds": 10
     },
     "PY": {
       "fiat": "PYG",
       "marketRate": 6241.464981,
-      "p2pMedian": 6215.5,
-      "offsetPct": -0.4,
+      "p2pMedian": 6200.01,
+      "offsetPct": -0.7,
       "source": "binance",
       "nAds": 10
     },
